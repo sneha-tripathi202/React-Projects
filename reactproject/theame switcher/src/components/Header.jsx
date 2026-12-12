@@ -11,7 +11,7 @@ const Header = () => {
         <h1 className='text-shadow-indigo-100'>TheameChanger</h1>
         <TheameChanger/>
       </div>
-      <div className={`min-h-screen bg-amber-100 flex justify-center items-center ${darkMode? "bg-blue-950" : "bg-gray-300"}`}>
+      <div className={`min-h-screen bg-amber-100 flex justify-center items-center ${darkMode? "bg-blue-950" : "bg-gray-500"}`}>
               <h1 className='text-white font-extrabold text-4xl'>Hello! Welcome to Theame Switcher : )</h1> 
       </div>
     </div>
